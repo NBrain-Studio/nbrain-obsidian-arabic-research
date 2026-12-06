@@ -1,0 +1,11 @@
+/* NBrain Obsidian Mixed-BiDi Academic Stylesheet */
+.markdown-rendered p:lang(ar),
+.cm-line[dir="rtl"] {
+  unicode-bidi: plaintext;
+  line-height: 1.75;
+}
+.markdown-rendered code,
+.markdown-rendered .math {
+  direction: ltr;
+  unicode-bidi: isolate;
+}

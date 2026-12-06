@@ -1,0 +1,11 @@
+{
+  "id": "nbrain-arabic-bidi-research",
+  "name": "NBrain Arabic BiDi & Scholarly Citations",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Prevents mixed Arabic-English academic citation bracket flipping ([@cite], DOIs, LaTeX math, clinical units) without altering YAML frontmatter or fenced code blocks, and generates BibTeX from Zenodo/Crossref DOIs.",
+  "author": "Eng. Nadeem Mohamed Badr Eldin",
+  "authorUrl": "https://nadeembadr.com",
+  "fundingUrl": "https://nbra.in",
+  "isDesktopOnly": false
+}

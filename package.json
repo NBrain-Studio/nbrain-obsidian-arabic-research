@@ -1,0 +1,9 @@
+{
+  "name": "nbrain-obsidian-arabic-research",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/bidi.test.js"
+  },
+  "author": "Eng. Nadeem Mohamed Badr Eldin (https://nadeembadr.com)",
+  "license": "MIT"
+}
